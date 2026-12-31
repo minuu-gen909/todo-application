@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f5f5f5;
+  color: #222;
+}
+
+header, main, footer {
+  max-width: 800px;
+  margin: 0 auto 20px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task.high .priority {
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.task.medium .priority {
+  color: #b45309;
+  font-weight: bold;
+}
+
+.task.low .priority {
+  color: #15803d;
+  font-weight: bold;
+}
+
+.task.completed .title {
+  text-decoration: line-through;
+  color: #777;
+}
+
